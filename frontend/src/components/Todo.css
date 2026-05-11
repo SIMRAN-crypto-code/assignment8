@@ -1,0 +1,53 @@
+.todo-container {
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+.input-box,
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.error {
+  color: red;
+}
+
+@media (max-width: 600px) {
+  .input-box,
+  .search-box,
+  .task-card {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
